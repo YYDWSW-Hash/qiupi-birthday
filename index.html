@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>球批，生日快乐！</title>
+  <meta name="description" content="12 月 9 日，球批，生日快乐！" />
+  <meta name="theme-color" content="#f5cbd0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@300;500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="card">
+    <div class="frame" aria-hidden="true"></div>
+    <span class="corner corner-tl" aria-hidden="true">✦</span>
+    <span class="corner corner-tr" aria-hidden="true">✦</span>
+
+    <p class="kicker">Happy Birthday</p>
+
+    <div class="cake-stage">
+      <span class="spark spark-1" aria-hidden="true">✦</span>
+      <span class="spark spark-2" aria-hidden="true">✦</span>
+      <div class="cake" id="cake" aria-hidden="true">
+        <div class="candle-row" id="candleRow" role="group" aria-label="五支蜡烛">
+          <button class="candle" type="button" aria-label="第 1 支蜡烛" data-lit="true"><span class="smoke"></span><span class="flame"></span><span class="wax"></span></button>
+          <button class="candle" type="button" aria-label="第 2 支蜡烛" data-lit="true"><span class="smoke"></span><span class="flame"></span><span class="wax"></span></button>
+          <button class="candle" type="button" aria-label="第 3 支蜡烛" data-lit="true"><span class="smoke"></span><span class="flame"></span><span class="wax"></span></button>
+          <button class="candle" type="button" aria-label="第 4 支蜡烛" data-lit="true"><span class="smoke"></span><span class="flame"></span><span class="wax"></span></button>
+          <button class="candle" type="button" aria-label="第 5 支蜡烛" data-lit="true"><span class="smoke"></span><span class="flame"></span><span class="wax"></span></button>
+        </div>
+        <div class="tier top"></div>
+        <div class="sprinkles"><span class="sprinkle s1"></span><span class="sprinkle s2"></span><span class="sprinkle s3"></span><span class="sprinkle s4"></span><span class="sprinkle s5"></span><span class="sprinkle s6"></span></div>
+        <div class="tier mid"></div>
+        <div class="tier base"></div>
+        <div class="plate"></div>
+      </div>
+    </div>
+
+    <div class="date">
+      <span>12</span>月<span>9</span>日
+    </div>
+
+    <h1 class="title">球批，生日快乐！</h1>
+    <p class="lead">祝万事顺遂，前程似锦。</p>
+
+    <section class="wish-zone" aria-label="吹蜡烛许愿">
+      <p class="wish-line" id="wishLine" aria-live="polite">点一下蜡烛就能吹灭它</p>
+      <div class="wish-actions">
+        <button class="btn btn-ghost" id="relightBtn" type="button">再点一次蜡烛</button>
+        <button class="btn btn-ghost" id="useMic" type="button">🎙️ 用嘴吹（开麦克风）</button>
+      </div>
+      <p class="candles-tip" id="candlesTip">悄悄告诉你：点一下蜡烛，再对着它吹口气</p>
+    </section>
+
+    <button class="btn" id="confettiBtn" type="button">再撒一次彩带 ✧</button>
+  </main>
+
+  <div class="balloons" aria-hidden="true">
+    <span class="balloon b1"><i></i></span>
+    <span class="balloon b2"><i></i></span>
+    <span class="balloon b3"><i></i></span>
+    <span class="balloon b4"><i></i></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
